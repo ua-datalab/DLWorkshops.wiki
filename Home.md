@@ -22,7 +22,7 @@ Learning Objectives
 
 ### Workshops in this series
 
-1. Lecture 1: [Introduction to HuggingFace for Data Science](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)
+1. Lecture 1: [Introduction to HuggingFace ](https://github.com/ua-datalab/Workshops/wiki/Lecture1:-Introduction-To-HuggingFace)
 
 
 ***
