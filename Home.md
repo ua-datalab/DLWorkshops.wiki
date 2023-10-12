@@ -2,7 +2,7 @@ Welcome to the DLWorkshops wiki!
 
 UA DATALAB WORKSHOP SERIES, FALL 2023 
 
-## Introduction To Deep Learning: Lecture 1
+## Introduction To Deep Learning: 
 
 <img src="https://images.unsplash.com/photo-1589149098258-3e9102cd63d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1478&q=80" width=840>
 
@@ -22,9 +22,7 @@ Learning Objectives
 
 ### Workshops in this series
 
-1. [Introduction to Python for Data Science](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)
-2. [Data Wrangling 101: Pandas in Action](https://github.com/ua-datalab/Workshops/wiki/Data%20Wrangling%20101:%20Pandas%20in%20Action)
-3. [Statistical Inference: The Backbone of Data Science](https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference)
+1. Lecture 1: [Introduction to HuggingFace for Data Science](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)
 
 
 ***
