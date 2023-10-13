@@ -8,3 +8,5 @@
  | [Continuation...P2](https://arizona.zoom.us/rec/share/RhxfiuurCmetpBgPcxdPUvj73G5PuVu8dY5Q_vSWPaYyUB2_iAINWSuWd07toWAp.4p1kq-cFAdh46hTp?startTime=1697141480000)
 
 ## An Introduction to HuggingFace
+
+* [Slides](https://docs.google.com/presentation/d/1F8lEe26cJIdwzbLRCaXa3wC_XVWZOhovUZBkiTtOW9c/edit#slide=id.g28bbf6beef0_0_63)
