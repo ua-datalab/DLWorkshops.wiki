@@ -21,9 +21,7 @@ Learning Objectives
 - To enable students and faculty to analyze and interpret diverse types of data, identify the right models, train and fine-tune neural network based models.
 
 ### Workshops in this series
-
-- Workshop 1: Introduction to HuggingFace 
-    - [slides](https://docs.google.com/presentation/d/1F8lEe26cJIdwzbLRCaXa3wC_XVWZOhovUZBkiTtOW9c/edit?usp=sharing)
+- Lecture 1: Introduction to HuggingFace (https://github.com/ua-datalab/DLWorkshops/wiki/Lecture1:-Introduction-To-HuggingFace)
     - [jupyter notebook](https://github.com/ua-datalab/DLWorkshops/blob/main/Workshop1%3A%20Intro_to_hugging_face/Intro_to_hugging_face.ipynb)
 
 
