@@ -35,7 +35,7 @@ Created: 10-06-2023; Updated: 10-11-2023
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-[Data Lab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute,
+[UArizona DataLab](https://datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona, 2023.
 test
 
