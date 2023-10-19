@@ -1,5 +1,10 @@
+:notebook: Full URL to this page : https://github.com/ua-datalab/DLWorkshops/wiki/Lecture2:-Introduction-To-Transformers
 Link to Lecture Slides: https://docs.google.com/presentation/d/1w8LZYwlw79OYhHSlbocxLc6Hv5m4MnJZ9aMDp2CsD7I/edit?usp=sharing
 
-Link to Jupyter Notebook:
+:computer: Codebase with examples: 
 
-Link to Zoom Recording: 
+:video_camera: [Link to Zoom recording P1]: 
+
+## An Introduction to Transformers
+
+* [Slides](https://docs.google.com/presentation/d/1w8LZYwlw79OYhHSlbocxLc6Hv5m4MnJZ9aMDp2CsD7I/edit?usp=sharing)
