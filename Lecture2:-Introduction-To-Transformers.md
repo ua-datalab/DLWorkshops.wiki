@@ -2,7 +2,7 @@
 
 :computer: Codebase with examples: https://github.com/ua-datalab/DLWorkshops/tree/main/Workshop2:%20Intro_to_transformers
 
-:video_camera: [Link to Zoom recording P1]: 
+:video_camera: [Link to Zoom recording](https://arizona.zoom.us/rec/share/UWCpupRr_SpWc9If4HIQxwKgJVd3OjMQMijiVM3CMelpf2qjHrZIROQvil33DsDI.9waXaWGlGkIb8x_s?startTime=1697746026000) 
 
 ## An Introduction to Transformers
 
