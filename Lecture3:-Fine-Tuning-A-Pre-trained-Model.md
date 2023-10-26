@@ -8,4 +8,4 @@
 
 ## Fine Tuning A Pre-trained Model
 
-* [Slides]()
+* [Slides](https://docs.google.com/presentation/d/1UQF6GLs0njTFXW-2uiIrKTAwtZ1wC1QylYVPqcnpiX0/edit?usp=sharing)
