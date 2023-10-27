@@ -4,7 +4,7 @@
 
 :computer: Codebase with examples: **https://github.com/ua-datalab/DLWorkshops/blob/main/https://github.com/ua-datalab/DLWorkshops/tree/main/Workshop3:%20Fine_Tuning_A_Pre-trained_model**
 
-:video_camera: [Link to Zoom recording]
+:video_camera: [Link to Zoom recording](https://arizona.zoom.us/rec/share/_psFkKSU27oDU4-BvkfNq2z6oOfyYNgKdX5dp3zooQ8ZLExV5cGDoiLeHTgDOgsP.zmWxx8aDkJTl5I8r?startTime=1698349763000)
 
 ## Fine Tuning A Pre-trained Model
 
