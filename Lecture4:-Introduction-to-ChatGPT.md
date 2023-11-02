@@ -8,4 +8,4 @@
 
 ## Introduction to ChatGPT
 
-* [Slides]()
+* [Slides](https://docs.google.com/presentation/d/1EVd498GFAuz6uRLGft_nXLbnwZTGe3QZV6Xw9qZWTnw/edit?usp=sharing)
