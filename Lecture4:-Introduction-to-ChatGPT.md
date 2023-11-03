@@ -4,7 +4,7 @@
 
 :computer: Codebase with examples: **https://github.com/ua-datalab/DLWorkshops/tree/main/lecture4_intro_GPT**
 
-:video_camera: [Link to Zoom recording]()
+:video_camera: [Link to Zoom recording](https://arizona.zoom.us/rec/share/l3OZeaIno_G2esLO-mfJkghiCBi1t449dtVWy02ZbvmZSZT6UH8moInfjXXqYeYg.HCBVXMMPNO_aGHPt?startTime=1698954890000)
 
 ## Introduction to ChatGPT
 
