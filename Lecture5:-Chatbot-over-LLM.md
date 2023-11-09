@@ -1,3 +1,7 @@
+📹 [Zoom link to recording](https://arizona.zoom.us/rec/share/CHa_GacX12C-iMSSHRxEXA6HFsBZl33K-f9ttVzmh9tdkNwp4oi7CcgxtwVNMhIv.DhG8MRUD7IBw8IA7?startTime=1699558919000)
+
+****
+
 Key take aways:
 
 > *  What is Turing Test
