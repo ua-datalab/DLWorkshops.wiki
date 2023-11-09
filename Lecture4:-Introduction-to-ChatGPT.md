@@ -2,7 +2,7 @@
 
 :notebook: Full URL to this page : **https://github.com/ua-datalab/DLWorkshops/wiki/Lecture4:-Introduction-to-ChatGPT**
 
-:computer: Codebase with examples: **https://github.com/ua-datalab/DLWorkshops/tree/main/lecture4_intro_GPT**
+:computer: Codebase with examples: **https://github.com/ua-datalab/DLWorkshops/tree/main/Lecture4_Intro_to_GPT**
 
 :video_camera: [Link to Zoom recording](https://arizona.zoom.us/rec/share/l3OZeaIno_G2esLO-mfJkghiCBi1t449dtVWy02ZbvmZSZT6UH8moInfjXXqYeYg.HCBVXMMPNO_aGHPt?startTime=1698954890000)
 
