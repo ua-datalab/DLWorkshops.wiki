@@ -1,3 +1,18 @@
+Key take aways:
+
+> *  What is Turing Test
+> *  Question answering vs dialogue systems
+> *  History of chat- bots
+>> *First chat bot ELIZA-1960
+>> * We-chat: 2009
+>> * ChatGPT: 2023
+> *  Types of chatbots
+>> * General
+>> * topic-specific
+
+
+
 References:
 - [Collection of awesome AI tools](https://github.com/hades217/awesome-ai)
 - [LLM chatbot using Meta's LLAMA 🦙](https://pub.towardsai.net/how-to-create-llama-2-chatbot-with-gradio-and-hugging-face-in-free-colab-729fe4fb5734)
+- [History of chatbots](https://onlim.com/en/the-history-of-chatbots/)
