@@ -24,6 +24,8 @@ Learning Objectives
 - [Lecture 1: Introduction to HuggingFace](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture1:-Introduction-To-HuggingFace)
 - [Lecture2: Introduction To Transformers](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture2:-Introduction-To-Transformers)
 - [Lecture3: Fine Tuning A Pre-trained model](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture3:-Fine-Tuning-A-Pre-trained-Model)
+- [Lecture4: Architectures]
+- [Lecture5: Chat bot using LLM]
 
 
 ***
