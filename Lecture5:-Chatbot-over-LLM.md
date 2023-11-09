@@ -3,7 +3,7 @@ Key take aways:
 > *  What is Turing Test
 > *  Question answering vs dialogue systems
 > *  History of chat- bots
->> *First chat bot ELIZA-1960
+>> * First chat bot ELIZA-1960
 >> * We-chat: 2009
 >> * ChatGPT: 2023
 > *  Types of chatbots
