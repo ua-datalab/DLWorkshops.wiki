@@ -25,7 +25,7 @@ Learning Objectives
 - [Lecture2: Introduction To Transformers](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture2:-Introduction-To-Transformers)
 - [Lecture3: Fine Tuning A Pre-trained model](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture3:-Fine-Tuning-A-Pre-trained-Model)
 - [Lecture4: Architectures]
-- [Lecture5: Chat bot using LLM]
+- [Lecture5: Chat bot using LLM](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture-5-Chatbot-over-LLM)
 
 
 ***
