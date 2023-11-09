@@ -9,7 +9,12 @@ Key take aways:
 > *  Types of chatbots
 >> * General
 >> * topic-specific
-> * Do chat bots over LLM really understand language? or is it just learning from context?
+> * Open Questions
+>>* Do chat bots over LLM really understand language? 
+>> * or is it just learning from context? 
+>> * How do humans learn things?
+>> * Is it from context or meaning or both?
+
 
 
 
