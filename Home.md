@@ -26,7 +26,7 @@ Learning Objectives
 - [Lecture3: Fine Tuning A Pre-trained model](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture3:-Fine-Tuning-A-Pre-trained-Model)
 - [Lecture4: Architectures+ Introduction to ChatGPT](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture4:-Introduction-to-ChatGPT)
 - [Lecture5: Chat bot using LLM](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture5:-Chatbot-over-LLM)
-
+- [Lecture6: CyVerse+ Fine Tune LLAMA ](https://github.com/ua-datalab/DLWorkshops/wiki/Lecture5:-Chatbot-over-LLM)
 
 ***
 ### Other resources
